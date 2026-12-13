@@ -1,0 +1,23 @@
+{
+  "profiles": 5,
+  "queries": 19,
+  "candidate_cutoff": "2026-03-16",
+  "limit": 12,
+  "min_similarity": 0.3,
+  "freshness_bonus": 0.05,
+  "held_out_per_query": 1,
+  "results": {
+    "tags": {
+      "hits": 3,
+      "hit_rate_at_12": 0.15789473684210525,
+      "ndcg_at_12": 0.05952261860902408,
+      "mean_queue_size": 12.0
+    },
+    "genre": {
+      "hits": 0,
+      "hit_rate_at_12": 0.0,
+      "ndcg_at_12": 0.0,
+      "mean_queue_size": 12.0
+    }
+  }
+}
